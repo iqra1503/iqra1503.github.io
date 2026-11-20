@@ -1,0 +1,49 @@
+# Publications — edited from the admin panel (/admin/).
+# status: published | accepted | under_review | in_preparation | ongoing
+# Add the full author lists (in order) once you have them.
+
+# ── Accepted ──────────────────────────────────────────────────────────────────
+
+- id: bangla-medical-qa-eval
+  title: "When Similarity Is Not Enough: An Empirical Evaluation of Bangla Medical Question Answering Using Embedding Similarity and LLM Judges"
+  authors:
+    - name: Jannatul Ferdous Iqra
+      is_me: true
+    - name: et al.
+      is_me: false
+  year: 2026
+  venue: "IEEE 3rd International Conference on Computing, Applications and Systems"
+  publisher: "IEEE"
+  conference: true
+  quartile: ""
+  impact_factor: ""
+  role: "Second author"
+  status: accepted
+  links:
+    doi: ""
+    pdf: ""
+    arxiv: ""
+    code: ""
+
+# ── Under review ──────────────────────────────────────────────────────────────
+
+- id: fl-heterogeneity-distillation
+  title: "Heterogeneity-Aware Loss Weighting for Consolidated Feature and Logit Distillation in Federated Learning"
+  authors:
+    - name: Jannatul Ferdous Iqra
+      is_me: true
+    - name: et al.
+      is_me: false
+  year: 2026
+  venue: "7th International Conference on Electrical Engineering and Information & Communication Technology (ICEEICT)"
+  publisher: ""
+  conference: true
+  quartile: ""
+  impact_factor: ""
+  role: "First author"
+  status: under_review
+  links:
+    doi: ""
+    pdf: ""
+    arxiv: ""
+    code: ""

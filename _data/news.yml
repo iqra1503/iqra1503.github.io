@@ -1,0 +1,16 @@
+# Recent news — edited from the admin panel (/admin/).
+# Each item: a short date label + text (basic HTML like <strong>/<em> allowed).
+- date: "2026"
+  text: "Paper accepted at the <strong>IEEE 3rd International Conference on Computing, Applications and Systems</strong> — \"When Similarity Is Not Enough: An Empirical Evaluation of Bangla Medical Question Answering Using Embedding Similarity and LLM Judges\"."
+- date: "2026"
+  text: "First-author paper submitted to <strong>ICEEICT 2026</strong> — \"Heterogeneity-Aware Loss Weighting for Consolidated Feature and Logit Distillation in Federated Learning\"."
+- date: "2026"
+  text: "Completed an <strong>Industrial Attachment</strong> at ASTGD, Rajshahi Hi-Tech Park, working on AI-driven business automation."
+- date: "2025"
+  text: "Joined the <strong>AI for Immersive Technology</strong> training program under <strong>BDSET</strong>."
+- date: "2025"
+  text: "Our team was shortlisted for the <strong>University Innovation Hub Program, Cohort 6</strong>."
+- date: "2024"
+  text: "Completed the 12-week <strong>Data Science &amp; Data Analysis</strong> training by the Data Science &amp; AI Community, RUET."
+- date: "2022"
+  text: "Enrolled in the B.Sc. ECE program at <strong>Rajshahi University of Engineering &amp; Technology</strong>."

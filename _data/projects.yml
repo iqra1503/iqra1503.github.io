@@ -1,0 +1,55 @@
+# Projects — edited from the admin panel (/admin/).
+# Each item: title, Font Awesome icon class, description, tags, and links.
+- title: E-commerce Watch Selling Website (MERN Stack)
+  icon: "fa-solid fa-cart-shopping"
+  description: >-
+    A full-stack e-commerce application built with MongoDB, Express.js, React.js, and Node.js,
+    with product browsing, user authentication, a shopping cart, and a responsive UI for a smooth
+    customer experience.
+  tags:
+    - MongoDB
+    - Express.js
+    - React.js
+    - Node.js
+  github: "https://github.com/iqra1503/Hourglass-Ecommerce-Website"
+  demo: ""
+
+- title: Fingerprint-Based Attendance System (ESP32 + R307)
+  icon: "fa-solid fa-fingerprint"
+  description: >-
+    A biometric attendance system using the ESP32 microcontroller and R307 fingerprint module to
+    securely authenticate users, logging attendance in real time and showing the authentication
+    status instantly on an interface.
+  tags:
+    - ESP32
+    - R307 Sensor
+    - Embedded Systems
+    - IoT
+  github: "https://github.com/iqra1503/Fingerprint-Based-Attendance-System-using-ESP32-and-R307-Sensor"
+  demo: ""
+
+- title: Grid-Connected Photovoltaic Inverter Simulation
+  icon: "fa-solid fa-solar-panel"
+  description: >-
+    Modeled and simulated a grid-connected photovoltaic (PV) inverter system in MATLAB/Simulink and
+    analyzed its performance in terms of efficiency, voltage regulation, and power quality.
+  tags:
+    - MATLAB
+    - Simulink
+    - Power Electronics
+    - Renewable Energy
+  github: "https://github.com/iqra1503/Grid-Connected-Photovoltaic-Inverter"
+  demo: ""
+
+- title: Recipe Book Website
+  icon: "fa-solid fa-utensils"
+  description: >-
+    A recipe-sharing platform built with HTML, CSS, PHP, and MySQL on XAMPP. Users can add, edit,
+    and view recipes, with categorized content in a clean and simple layout.
+  tags:
+    - PHP
+    - MySQL
+    - HTML
+    - CSS
+  github: "https://github.com/iqra1503/Recipebook-Ecommerce-Website"
+  demo: ""

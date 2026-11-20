@@ -1,0 +1,28 @@
+# Author profile — edited from the admin panel (/admin/).
+# Drives the home/about page, the profile card, and social links.
+name: Jannatul Ferdous Iqra
+position: B.Sc. in Electrical and Computer Engineering, RUET
+institution: Rajshahi University of Engineering & Technology
+location: Dhaka, Bangladesh
+email: jannatuliqra134340@gmail.com
+github: iqra1503
+linkedin: jannatul-ferdous-iqra-6a55bb32
+codeforces: iqra_15
+# Leave google_scholar / orcid empty to hide those links.
+google_scholar: ""
+orcid: ""
+# Google Scholar metrics. These are a manual snapshot — Scholar has no public
+# API, so update them from the admin panel when they change. Leave
+# scholar_citations empty to hide the metrics line on the Publications page.
+scholar_citations: ""
+scholar_hindex: ""
+scholar_i10: ""
+scholar_updated: ""
+bio: |
+  I am a **B.Sc. student in Electrical and Computer Engineering** at [Rajshahi University of Engineering & Technology (RUET)](https://www.ruet.ac.bd/), Bangladesh. My interests lie in **machine learning**, natural language processing, and data science, with a focus on how we evaluate and train AI systems reliably.
+
+  My recent research covers **evaluation of Bangla medical question answering** using embedding similarity and LLM judges, and **knowledge distillation in federated learning** under client heterogeneity.
+
+  Alongside research, I have built full-stack web applications and embedded systems, and I practise **competitive programming** on Codeforces.
+seeking: |
+  **I am open to research collaborations and opportunities.** Feel free to reach out at [jannatuliqra134340@gmail.com](mailto:jannatuliqra134340@gmail.com).

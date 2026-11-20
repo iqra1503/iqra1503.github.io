@@ -1,0 +1,138 @@
+#main-navbar {
+  background-color: var(--bg-navbar) !important;
+  box-shadow: var(--navbar-shadow);
+  transition: background-color $theme-transition, box-shadow $theme-transition;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+
+  .navbar-brand {
+    color: var(--text-primary) !important;
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    transition: color $theme-transition;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 55vw;
+
+    @media (min-width: $breakpoint-md) {
+      max-width: none;
+    }
+
+    &:hover {
+      color: var(--accent) !important;
+      text-decoration: none;
+    }
+  }
+
+  .nav-link {
+    color: var(--text-secondary) !important;
+    font-size: 0.88rem;
+    padding: 0.5rem 0.75rem !important;
+    border-radius: 6px;
+    transition: color $theme-transition, background-color $theme-transition;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+
+    &:hover {
+      color: var(--text-primary) !important;
+      background-color: var(--bg-secondary);
+    }
+
+    &.active {
+      color: var(--accent) !important;
+      font-weight: 600;
+      background-color: transparent;
+    }
+  }
+
+  // Desktop: the toggle glyph sits centred in a 44px box; pull the box out so
+  // the glyph, not the box, lines up with the content's right edge.
+  @media (min-width: $breakpoint-md) {
+    #navbarMain .theme-toggle-btn {
+      margin-right: -0.75rem;
+    }
+  }
+
+  // Mobile collapsed menu styles
+  .navbar-collapse {
+    @media (max-width: #{$breakpoint-md - 1}) {
+      background-color: var(--bg-navbar);
+      border-top: 1px solid var(--border-color);
+      margin-top: 0.5rem;
+      padding: 0.5rem 0;
+
+      .nav-item {
+        border-bottom: 1px solid var(--border-color);
+
+        &:last-child {
+          border-bottom: none;
+        }
+      }
+
+      .nav-link {
+        padding: 0.75rem 1rem !important;
+        border-radius: 0;
+      }
+    }
+  }
+
+  .navbar-toggler {
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    padding: 0.3rem 0.5rem;
+    min-width: 44px;
+    min-height: 44px;
+
+    &:focus {
+      box-shadow: none;
+    }
+  }
+}
+
+// Fix hamburger icon in dark mode
+html[data-theme="dark"] #main-navbar .navbar-toggler-icon {
+  filter: invert(1);
+}
+
+// Theme toggle icon visibility — CSS-driven so multiple instances work
+.icon-moon { display: block; }
+.icon-sun  { display: none;  }
+html[data-theme="dark"] .icon-moon { display: none;  }
+html[data-theme="dark"] .icon-sun  { display: block; }
+
+// Theme toggle button
+.theme-toggle-btn {
+  color: var(--text-secondary);
+  background: transparent;
+  border: none;
+  border-radius: 50%;
+  width: 2.5rem;
+  height: 2.5rem;
+  min-width: 44px;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.05rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: color $theme-transition, background-color $theme-transition;
+  padding: 0;
+
+  i { pointer-events: none; }
+  svg { pointer-events: none; }
+
+  &:hover {
+    color: var(--accent);
+    background-color: var(--bg-secondary);
+  }
+
+  &:focus {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+    box-shadow: none;
+  }
+}
